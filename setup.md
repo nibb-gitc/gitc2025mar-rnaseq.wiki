@@ -18,7 +18,7 @@
 
 ### 2. OS上で使用するソフトウェアのインストール
   * IGV 
-    * http://software.broadinstitute.org/software/igv/
+    * https://igv.org/doc/desktop/
     * Download IGV → OSに合った「Java included」を選択してインストール
       * M1 プロセッサ Mac には、Java included はインストールできない。Javaを別にインストールし、「Separate Java 11 required」を選択すること
   * R　
