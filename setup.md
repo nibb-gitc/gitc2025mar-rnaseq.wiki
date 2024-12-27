@@ -6,8 +6,8 @@
   * Zoom　
     * https://zoom.us/
     * 講義はZoomウェビナーで配信されます。
-    * インストール・利用方法は[こちら(Zoomウェビナーについて)](https://github.com/nibb-gitc/gitc2024jul-rnaseq/blob/main/documents/Zoom_setup.pdf)
-    * **バージョン6以上での利用をお願いします。**
+    * インストール・利用方法は[こちら(Zoomウェビナーについて)](https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/documents/Zoom_setup.pdf)
+    * **最新バージョンでの利用をお願いします。**
 
 ## 講義内で使用する解析用ソフトウェア
 
