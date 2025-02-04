@@ -1,15 +1,24 @@
+## CRANパッケージ：GUIインストールかコマンドラインインストールかどちらかを選べる
+* GUIインストールはコマンド入力が不要だが、一つづつインストールしていく必要がある
+
+#### プランA：CRANパッケージ　GUIインストール
 1. メニュー「パッケージとデータ」-「パッケージインストーラ」
-1. CRAN（バイナリ）または、BioConductor（バイナリ）
+1. CRAN（バイナリ）
 1. 検索窓にパッケージ名を入れる
 1. 「一覧を取得」
 1. パッケージの行を選択
 1. 「依存パッケージも含める」にチェック
 1. 「選択をインストール」
 
+インストール結果やエラーなどは、Rのコマンド画面に出る
 
-インストール結果やエラーなどは、Rの画面に出る
+#### プランB：CRANパッケージ　コマンドラインで一括インストール
 
-#### もし下記のエラーが出た場合
+```
+> install.packages(c("coop", "dendextend", "gplots", "ggnewscale", "ggridges", "ggupset", "rgl", "Rtsne", "umap"), dependencies = TRUE)
+```
+
+#### もし下記のようなエラーが出た場合
 
 
 ```
@@ -27,16 +36,14 @@
 
 
 
-### Bioconductor パッケージインストーラから見えない場合（org.Sc.sgd.db, org.Mm.eg.db 等）
-
+## Bioconductor パッケージのインストール
+昔は「パッケージインストーラ」からインストールできたが、最近働かない
 Rのターミナルからインストールする
 
 ```
-> if (!require(“BiocManager”, quietly = TRUE))
-    install.packages(“BiocManager”)
-> BiocManager::install("GenomeInfoDbData")
-> BiocManager::install("org.Sc.sgd.db")
-> BiocManager::install("org.Mm.eg.db")
+> if (!require(“BiocManager”, quietly = TRUE))　install.packages(“BiocManager”)
+> BiocManager::install(c("edgeR", "topGO", "Rgraphviz", "AnnotationHub", "clusterProfiler", "GOSemSim"))
+> BiocManager::install(c("GenomeInfoDbData", "org.Mm.eg.db", "org.Sc.sgd.db"))
 ```
 
 途中で
