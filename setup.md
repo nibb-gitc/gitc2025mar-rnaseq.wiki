@@ -25,7 +25,7 @@
     * 本家サイト　https://www.r-project.org/
     * 下記からOSに合ったR本体をダウンロードしてインストール
     * https://cloud.r-project.org/
-      * 以下、追加で必要なパッケージ一覧（依存パッケージを含む）（[インストールで困ったら](R_Package_Install)）
+      * 以下、追加で必要なパッケージ一覧（依存パッケージを含む）（[必見：パッケージインストール方法](R_Package_Install)）
       * CRAN パッケージ：
         * coop
         * dendextend
@@ -36,14 +36,14 @@
         * rgl  (インストールできない時は先に Xquartz https://www.xquartz.org/ をインストールする(Mac))
         * Rtsne
         * umap<br>
-      * Bioconductor パッケージ (https://bioconductor.org/install/ も参照)：
+      * Bioconductor パッケージ
         * edgeR
         * topGO
         * Rgraphviz
         * AnnotationHub
         * clusterProfiler
         * GOSemSim<br>
-      * BioManager パッケージ （[インストールで困ったら](R_Package_Install) を参照）：
+      * BioManager パッケージ
         * GenomeInfoDbData
         * org.Mm.eg.db
         * org.Sc.sgd.db
