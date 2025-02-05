@@ -1,4 +1,4 @@
-## CRANパッケージ：GUIインストールかコマンドラインインストールかどちらかを選べる
+## CRANパッケージ：GUIインストールかコマンドインストールかどちらかを選べる
 * GUIインストールはコマンド入力が不要だが、一つづつインストールしていく必要がある
 * プランA or B お好きな方法で
 
@@ -14,7 +14,7 @@
 
 インストール結果やエラーなどは、Rのコマンド画面に出る
 
-#### プランB：CRANパッケージ　コマンドラインで一括インストール
+#### プランB：CRANパッケージ　コマンドで一括インストール
 
 ```
 > install.packages(c("coop", "dendextend", "gplots", "ggnewscale", "ggridges", "ggupset", "rgl", "Rtsne", "umap"), dependencies = TRUE)
@@ -40,7 +40,7 @@
 
 ## Bioconductor パッケージのインストール
 昔は「パッケージインストーラ」からインストールできたが、最近働かない
-Rのターミナルからインストールする
+Rのコマンドでインストールする
 
 ```
 > if (!require(“BiocManager”, quietly = TRUE))　install.packages(“BiocManager”)
