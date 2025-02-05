@@ -43,7 +43,7 @@
 Rのコマンドでインストールする
 
 ```
-> if (!require(“BiocManager”, quietly = TRUE))　install.packages(“BiocManager”)
+> if (!require("BiocManager", quietly = TRUE))　install.packages("BiocManager")
 > BiocManager::install(c("edgeR", "topGO", "Rgraphviz", "AnnotationHub", "clusterProfiler", "GOSemSim"))
 > BiocManager::install(c("GenomeInfoDbData", "org.Mm.eg.db", "org.Sc.sgd.db"))
 ```
