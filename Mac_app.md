@@ -27,7 +27,7 @@ brew install seqkit
 brew install cutadapt
 brew install sratoolkit
 brew install samtools
-brew install salmon　　#注意点あり
+brew install salmon
 brew install hisat2　　#注意点あり
 brew install stringtie
 brew install gffcompare
@@ -41,7 +41,7 @@ brew install wget
    　FAQ: https://github.com/nibb-gitc/gitc2025mar-rnaseq/wiki/FAQ
 
 > [!CAUTION]
-> **hisat2**および**salmon**は、現時点でApple製M1,M2 チップに対応していません。<br>
+> **hisat2** は、現時点でApple製M1,M2 チップに対応していません。<br>
 > [Rosseta](https://support.apple.com/ja-jp/102527) を利用してインストールすることは可能ですが、ここでは言及しません　すみません
 
 
