@@ -32,6 +32,8 @@ brew install salmon
 brew install hisat2　　#注意点あり
 brew install stringtie
 brew install gffcompare
+brew install gffread
+brew install transdecoder
 brew install blast
 brew install diamond
 brew install wget
@@ -41,28 +43,16 @@ brew install wget
 > brewでhisat2をインストールしても正常に動作しな場合は、下記のFAQのページを参考に対応ください。 <br>
    　FAQ: https://github.com/nibb-gitc/gitc2025mar-rnaseq/wiki/FAQ
 
-5. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
+
+5. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく
+
 または、
 ```
-curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py -O
-curl http://ccb.jhu.edu/software/stringtie/dl/prepDE.py3 -O
+wget http://ccb.jhu.edu/software/stringtie/dl/prepDE.py
+wget http://ccb.jhu.edu/software/stringtie/dl/prepDE.py3
 ```
-で保存
+で保存。この「prepDE.py」「prepDE.py3」**そのもの**がソフトウェアとなっている
 
-
-6. [gffread](https://github.com/gpertea/gffread) を ```git``` および ```make``` コマンドでインストール
-* 同じ gffread ディレクトリ内にインストールされます
-```
-git clone https://github.com/gpertea/gffread
-cd gffread
-make release
-```
-7. [TransDecoder](https://github.com/TransDecoder/TransDecoder/wiki) を ```git```コマンドでダウンロードしておく
-* ダウンロードしたディレクトリ内の```TransDecoder.LongOrfs``` と ```TransDecoder.Predict``` がそのままソフトウェアとなる
-```
-git clone https://github.com/TransDecoder/TransDecoder
-(cd TransDecoder)
-```
 
 0. [Trinityrnaseq](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
 * このアプリケーションはパソコンでの動作を推奨しませんのでインストールは不要です
@@ -145,5 +135,4 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
 * [[Homebrewの使い方と用語集|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/documents/brew.pdf]]
-* [python (wikipedia)](https://ja.wikipedia.org/wiki/Python)
 * [pip (wikipedia)](https://ja.wikipedia.org/wiki/Pip)
