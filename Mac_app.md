@@ -3,6 +3,7 @@
     * 必要に応じて、パスが通っている場所にコピーするか ```~/bin``` ディレクトリを作ってコピーした上に ```~/.zshrc``` または、```~/.bash_profile``` を編集してバスを通す などの操作をしてください。
     * 常にカレントディレクトリを気にしながら作業しましょう
 
+下記のステップは Apple M2 Max + Sonoma 14.7.2 で動作を確認しました
 
 ***
 
@@ -39,12 +40,6 @@ brew install wget
 > [!Tip]
 > brewでhisat2をインストールしても正常に動作しな場合は、下記のFAQのページを参考に対応ください。 <br>
    　FAQ: https://github.com/nibb-gitc/gitc2025mar-rnaseq/wiki/FAQ
-
-> [!CAUTION]
-> **hisat2** は、現時点でApple製M1,M2 チップに対応していません。<br>
-> [Rosseta](https://support.apple.com/ja-jp/102527) を利用してインストールすることは可能ですが、ここでは言及しません　すみません
-
-
 
 5. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
 または、
