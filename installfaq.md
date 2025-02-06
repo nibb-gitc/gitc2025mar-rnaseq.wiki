@@ -20,7 +20,7 @@ This is perl 5, version 34,
 ```
 
 * perl 自体は必ず入っているはずなので、システムのperlを使うようにしたい
-* シバンをコマンド一発勝負で書き換える（/usr/bin/perl5.30 -> /usr/bin/env perl)　失敗したらごめんなさい
+* シバンをコマンド一発勝負で書き換える（`/usr/bin/perl5.30` -> `/usr/bin/env perl`)　失敗したらごめんなさい
 
 ```
 % which bowtie2
