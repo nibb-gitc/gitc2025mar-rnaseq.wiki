@@ -2,7 +2,7 @@
 
 ***
 
-### プロキシ(proxy)環境下でaptが使えない
+### プロキシ(proxy)環境下でaptが使えない (Ubuntu)
 * プロキシのURL：ポート番号を控える（ここでは説明のために http://192.168.11.9:3128 だと仮定する）
 * 面倒だが毎回 apt 実行時に -o 引数でプロキシを経由することを教えてやる
 
@@ -12,7 +12,7 @@
 * `/etc/apt/apt.conf` を編集する などの解法もある　詳しくはGoogleかGPT先生へ
 
 ### bowtie2 で bad interpreter: /usr/bin/perl5.30 エラー
-* bowtie2 は perl で書かれている（bowtie2-build は python で書かれており、エラーにならない）
+* bowtie2 は perl で書かれている。bowtie2-build は python で書かれており、エラーにならない
 * brew でインストールされる bowtie2 はシバンがベタ書きなので、perl5.30 がないのだろうと推測される（下記は筆者の環境、perl5.34）
 
 ```
