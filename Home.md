@@ -30,7 +30,6 @@
 * 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|]]
 * 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|]]
 * 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|]]
-    * 一部修正しました(2/28 16:15) [[RNA-seq：トランスクリプトベース|]]
 * 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|]]
 * 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)]()
 * 7. [[多変量解析 (Multivariate analysis)|]]
