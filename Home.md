@@ -96,8 +96,7 @@ NGS Informatics
 * [seqkit] (https://bioinf.shenwei.me/seqkit/)
 
 R
-* [R home] (http://cran.r-project.org/)
-* [R japanese Wiki] (http://www.okadajp.org/RWiki/)
+* [R home] (https://www.r-project.org/)
 * [Bioconductor] (http://www.bioconductor.org/)
     * [edgeR] (http://www.bioconductor.org/packages/release/bioc/html/edgeR.html)
 
