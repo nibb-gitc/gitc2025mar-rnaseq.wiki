@@ -16,4 +16,7 @@
 ## 参考
 * [[GITC NGS解析入門 Wiki|https://github.com/nibb-unix/gitc202502-unix/wiki]]
 
+#### 特別企画
+*  [[インストール不具合に回答|installfaq]]
+
 #### [[Wikiトップ|https://github.com/nibb-gitc/gitc2025mar-rnaseq/wiki]]
