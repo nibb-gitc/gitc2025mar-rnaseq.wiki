@@ -123,9 +123,7 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 
 14. InterProScan　**80GBの空き容量が必要です**
 * インストール方法をここでは解説しません。
-* [Installation requirements](https://interproscan-docs.readthedocs.io/en/latest/InstallationRequirements.html) を見て余裕があればインストールしてみてください。
-
-
+* [Installation requirements](https://interproscan-docs.readthedocs.io/en/v5/InstallationRequirements.html) を見て余裕があればインストールしてみてください。
 
 
 
