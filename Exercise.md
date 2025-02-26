@@ -5,7 +5,7 @@
 * [[ex201]] -- IGVによる可視化 RNA-Seq結果の可視化
 * [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2）
 * [[ex203]] -- IGVによる可視化 batch処理
-* [[ex204]] -- IGVによる可視化 メチル化callingデータの可視化  (under construction)
+* [[ex204]] -- IGVによる可視化 メチル化callingデータの可視化
 
 ### RNA-seq基礎 3
 * [[ex301]] -- data import and visualization
