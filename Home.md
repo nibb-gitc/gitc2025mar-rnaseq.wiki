@@ -26,14 +26,14 @@
 
 * [[演習環境への移動(Move to an exercise environment)|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/documents/%E6%BC%94%E7%BF%92%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%A7%BB%E5%8B%95.pdf]]
 * 0. [[Introduction|]]
-* 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|]]
-* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|]]
+* 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/textbook/1_NGS_advanced_202503.pdf]]
+* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/textbook/2_NGS%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf]]
 * 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|]]
 * 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|]]
-* 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|]]
+* 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
 * 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)]()
-* 7. [[多変量解析 (Multivariate analysis)|]]
-* 8. [[Gene Ontology 解析|]]
+* 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/textbook/7_%E5%A4%9A%E5%A4%89%E9%87%8F%E8%A7%A3%E6%9E%90_gitc2025mar-rnaseq.pdf]]
+* 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2025mar-rnaseq/blob/main/textbook/8_GO%E8%A7%A3%E6%9E%90.pdf]]
 
 
 #### 講義資料、サンプルデータおよびZoomでの講義動画についての注意事項
