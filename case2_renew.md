@@ -396,6 +396,9 @@ edgeR
 
 http://bioconductor.org/packages/release/bioc/html/edgeR.html
 
+multiqc
+
+https://docs.seqera.io/multiqc
 
 ## Notes
 
