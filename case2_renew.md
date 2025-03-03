@@ -260,7 +260,7 @@ y ←で確認
 stringtie --merge -p 4 -G genes.gtf -o stringtie_merged_no_e.gtf sample.list
 
 ```
-## Inspect new anntation
+## Inspect new annotation
 
 gffcompareを使って、stringtie mergeによって追加されたgtf情報を確認
 
