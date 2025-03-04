@@ -111,4 +111,6 @@ Warning messages:
 > library(edgeR)
  Loading required package: limma
 ```
-となれば講義中は大丈夫！
+となれば講義中は大丈夫！（たぶん）<br>
+Rのバージョンによっては、上記のような質問が出ずに終わるが、```> library(edgeR)``` や ```> library(GenomeInfoDbData)``` としてエラーにならなければOK<br>
+（Warning は警告であり、エラーではない）
