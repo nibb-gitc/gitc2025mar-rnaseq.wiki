@@ -41,6 +41,7 @@
         * topGO
         * Rgraphviz
         * AnnotationHub
+        * fgsea
         * clusterProfiler
         * GOSemSim<br>
       * BioManager パッケージ
