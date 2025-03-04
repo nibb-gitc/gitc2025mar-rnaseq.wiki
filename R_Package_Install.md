@@ -72,3 +72,44 @@ rgl 0.108.3 0.109.6              TRUE
 
 これは「no」で回避、少し古いが先に入っているバイナリー版を使う。
 ここでコンパイルするとだいたい失敗する
+
+次に
+
+```
+Downloading GitHub repo ctlab/fgsea@HEAD
+These packages have more recent versions available.
+It is recommended to update all of them.
+Which would you like to update?
+
+1: All                          
+2: CRAN packages only           
+3: None                         
+4: cpp11 (0.5.1 -> 0.5.2) [CRAN]
+
+Enter one or more numbers, or an empty line to skip updates: 
+```
+ここは「1」を選ぶ
+さらに、
+
+```
+Old packages: 'cpp11'
+Update all/some/none? [a/s/n]:  
+```
+これは「a」で
+最後に
+
+```
+Warning messages:
+1: package(s) not installed when version(s) same as or greater than current; use
+  `force = TRUE` to re-install: 'edgeR' 'topGO' 'Rgraphviz' 'AnnotationHub'
+  'fgsea' 'GOSemSim' 
+2: package(s) not installed when version(s) same as or greater than current; use
+  `force = TRUE` to re-install: 'GenomeInfoDbData' 'org.Mm.eg.db'
+  'org.Sc.sgd.db' 
+```
+と言われるが、これは無視でOK
+```
+> library(edgeR)
+ Loading required package: limma
+```
+となれば講義中は大丈夫！
