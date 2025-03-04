@@ -40,8 +40,7 @@
 
 
 ## Bioconductor パッケージのインストール
-昔は「パッケージインストーラ」からインストールできたが、最近働かない
-Rのコマンドでインストールする
+昔は「パッケージインストーラ」からインストールできたが、最近働きが悪いので、Rのコマンドでインストールする
 
 ```
 > if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager")
