@@ -86,6 +86,9 @@ UNIX 環境の構築に関する資料
 
 ### Web links
 
+計算科学研究センター
+- [RCCSホームページ](https://ccportal.ims.ac.jp/)
+
 NGS Informatics
 * [samtools] (http://www.htslib.org)
 * [bowtie2] (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
