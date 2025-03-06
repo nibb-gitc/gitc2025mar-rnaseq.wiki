@@ -214,7 +214,7 @@ ruby merge_salmon_quant.rb salmon_out_D1 salmon_out_D2 salmon_out_D3 salmon_out_
 UNIX環境
 
 ```
-$ scp courseXX@bias5.nibb.ac.jp:{PATH_TO_CASE1}/salmon_quant.txt ./
+$ scp XXX@ccfep.ims.ac.jp:{PATH_TO_CASE1}/salmon_quant.txt ./
 ```
 
 R環境
